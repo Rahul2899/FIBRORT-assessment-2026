@@ -1,0 +1,42 @@
+name: fibrort-basyx
+services:
+  postgres:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: basyx
+      POSTGRES_PASSWORD: local-demo
+      POSTGRES_DB: basyx
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "basyx", "-d", "basyx"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+    volumes:
+      - basyx_data:/var/lib/postgresql
+
+  config:
+    image: eclipsebasyx/basyxconfigurationservice-go:latest
+    environment: &database
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: "5432"
+      POSTGRES_USER: basyx
+      POSTGRES_PASSWORD: local-demo
+      POSTGRES_DBNAME: basyx
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  aas_environment:
+    image: eclipsebasyx/aasenvironment-go:latest
+    environment:
+      <<: *database
+      SERVER_PORT: "5004"
+      GENERAL_EXTERNALURL: http://localhost:8090
+      ABAC_ENABLED: "false"
+    ports:
+      - "127.0.0.1:8090:5004"
+    depends_on:
+      config:
+        condition: service_completed_successfully
+volumes:
+  basyx_data:
