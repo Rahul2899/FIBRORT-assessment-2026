@@ -1,0 +1,26 @@
+{
+  "source": "data/product_technical_data_ER15.pdf",
+  "article_number": "4-815-911-0155",
+  "accepted": [
+    {"key": "table_top.diameter", "page": 1, "section": "Table top", "label": "diameter", "raw": "Ø 410 mm", "value": "410", "unit": "mm"},
+    {"key": "allowed_loading.rotating_diameter", "page": 1, "section": "Allowed loading data", "label": "rotating diameter", "raw": "Ø 2000 mm", "value": "2000", "unit": "mm"},
+    {"key": "indexing.indexing_time_ts", "page": 1, "section": "Indexing time", "label": "indexing time ts", "raw": "4,08 s", "value": "4.08", "unit": "s"},
+    {"key": "indexing.dwell_time_th", "page": 1, "section": "Indexing time", "label": "dwell time th", "raw": "0,32 s", "value": "0.32", "unit": "s"},
+    {"key": "allowed_loading.additional_tangential_moment", "page": 1, "section": "Allowed loading data", "label": "additional tangential moment", "raw": "0 Nm", "value": "0", "unit": "Nm"},
+    {"key": "load.weight", "page": 1, "section": "Load Data", "label": "weight", "raw": "150 kg", "value": "150", "unit": "kg", "modifier": "approximate"},
+    {"key": "accuracies.indexing_accuracy", "page": 1, "section": "Accuracies", "label": "indexing accuracy in arc sec", "raw": "± 20 \"", "value": "20", "unit": "arcsec", "modifier": "plus_minus"},
+    {"key": "drive.motor_speed", "page": 2, "section": "Drive Data", "label": "motor speed n1", "raw": "935 min-1", "value": "935", "unit": "min-1"},
+    {"key": "drive.voltage_frequency", "page": 2, "section": "Drive Data", "label": "voltage, frequency", "raw": "230/400V 50Hz", "value": "230/400V 50Hz"},
+    {"key": "additional_assemblies.centring_ring", "page": 2, "section": "Additional assemblies", "label": "centering ring", "raw": "Ø 170 k6", "value": "Ø 170 k6"}
+  ],
+  "withheld": [
+    {"case": "wrong_section_same_unit", "key": "table_top.diameter", "candidate": {"value": "2000", "unit": "mm", "evidence_key": "allowed_loading.rotating_diameter"}, "expected_reason": "source_mismatch"},
+    {"case": "wrong_value_correct_row", "key": "indexing.indexing_time_ts", "candidate": {"value": "4.80", "unit": "s", "evidence_key": "indexing.indexing_time_ts"}, "expected_reason": "value_mismatch"},
+    {"case": "wrong_unit", "key": "table_top.diameter", "candidate": {"value": "410", "unit": "kg", "evidence_key": "table_top.diameter"}, "expected_reason": "unexpected_unit"},
+    {"case": "missing_row", "key": "allowed_loading.additional_tangential_moment", "candidate": null, "expected_reason": "missing"},
+    {"case": "conflicting_values", "key": "table_top.diameter", "candidate_rows": ["Ø 410 mm", "Ø 420 mm"], "expected_reason": "ambiguous"}
+  ],
+  "mapping_review": [
+    {"key": "gearbox.speed_n2", "page": 2, "section": "Gearbox", "label": "motor speed n2", "raw": "13", "value": "13", "unit": null, "review_if": "Task 2 target requires a unit"}
+  ]
+}
