@@ -714,7 +714,7 @@
                     }
                   ],
                   "valueType": "xs:string",
-                  "value": "SA57DRN80MK6BE1/HR/IS/TF",
+                  "value": "SA57DRN80MK6BE1 /HR/IS/TF",
                   "modelType": "Property"
                 },
                 {
@@ -982,7 +982,7 @@
                     }
                   ],
                   "valueType": "xs:string",
-                  "value": "BES M12MI-PSC20B-S04G Balluff",
+                  "value": "BES M12MI-PSC20B- S04G Balluff",
                   "modelType": "Property"
                 },
                 {
