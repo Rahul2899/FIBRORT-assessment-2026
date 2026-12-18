@@ -1,0 +1,471 @@
+{
+  "source": "product_technical_data_ER15.pdf",
+  "sha256": "e9331d2aa5cc5281a61a721ec007b274e716ba7493fc83d339956e152c4ae952",
+  "article_number": "4-815-911-0155",
+  "counts": {
+    "accepted": 33,
+    "flagged": 0,
+    "missing": 0
+  },
+  "fields": {
+    "load.division": {
+      "status": "accepted",
+      "value": "2",
+      "value_type": "number",
+      "evidence": {
+        "page": 1,
+        "section": "Load Data",
+        "label": "division",
+        "rows": [
+          "Teilung                                                        2                      division"
+        ]
+      }
+    },
+    "load.direction_of_rotation": {
+      "status": "accepted",
+      "value": "rechts-links CW -CCW",
+      "value_type": "text",
+      "evidence": {
+        "page": 1,
+        "section": "Load Data",
+        "label": "direction of rotation",
+        "rows": [
+          "Drehrichtung                                             rechts-links                 direction of rotation",
+          "                                                      CW -CCW"
+        ]
+      }
+    },
+    "load.working_position": {
+      "status": "accepted",
+      "value": "Schaltteller horizontal Drehachse vertikal table top horizontal turning axis vertical",
+      "value_type": "text",
+      "evidence": {
+        "page": 1,
+        "section": "Load Data",
+        "label": "working position",
+        "rows": [
+          "Arbeitslage                                     Schaltteller horizontal               working position",
+          "                                                 Drehachse vertikal",
+          "                                                 table top horizontal",
+          "                                                 turning axis vertical"
+        ]
+      }
+    },
+    "load.height": {
+      "status": "accepted",
+      "value": "220",
+      "value_type": "number",
+      "unit": "mm",
+      "evidence": {
+        "page": 1,
+        "section": "Load Data",
+        "label": "height",
+        "rows": [
+          "Bauhöhe                                                    220 mm                     height"
+        ]
+      }
+    },
+    "load.center_hole": {
+      "status": "accepted",
+      "value": "70",
+      "value_type": "number",
+      "unit": "mm",
+      "modifier": "diameter",
+      "evidence": {
+        "page": 1,
+        "section": "Load Data",
+        "label": "center hole",
+        "rows": [
+          "Mittenbohrung                                       Ø       70 mm                     center hole"
+        ]
+      }
+    },
+    "load.weight": {
+      "status": "accepted",
+      "value": "150",
+      "value_type": "number",
+      "unit": "kg",
+      "modifier": "approximate",
+      "evidence": {
+        "page": 1,
+        "section": "Load Data",
+        "label": "weight",
+        "rows": [
+          "Gewicht ca.                                                150 kg                     weight"
+        ]
+      }
+    },
+    "table_top.diameter": {
+      "status": "accepted",
+      "value": "410",
+      "value_type": "number",
+      "unit": "mm",
+      "modifier": "diameter",
+      "evidence": {
+        "page": 1,
+        "section": "Table top",
+        "label": "diameter",
+        "rows": [
+          "Durchmesser                                         Ø      410 mm                     diameter"
+        ]
+      }
+    },
+    "table_top.boring_pattern": {
+      "status": "accepted",
+      "value": "Standard standard",
+      "value_type": "text",
+      "evidence": {
+        "page": 1,
+        "section": "Table top",
+        "label": "boring pattern",
+        "rows": [
+          "Bohrbild                                                  Standard                    boring pattern",
+          "                                                          standard"
+        ]
+      }
+    },
+    "accuracies.runout_of_centre_bore": {
+      "status": "accepted",
+      "value": "0.03",
+      "value_type": "number",
+      "unit": "mm",
+      "evidence": {
+        "page": 1,
+        "section": "Accuracies",
+        "label": "runout of centre bore",
+        "rows": [
+          "Rundlauf der Zentrierbohrung                               0,03 mm                    runout of centre bore"
+        ]
+      }
+    },
+    "accuracies.runout_of_table_top_face": {
+      "status": "accepted",
+      "value": "0.03",
+      "value_type": "number",
+      "unit": "mm",
+      "evidence": {
+        "page": 1,
+        "section": "Accuracies",
+        "label": "runout of table top face",
+        "rows": [
+          "Planlauf des Schalttellers                                 0,03 mm                    runout of table top face"
+        ]
+      }
+    },
+    "accuracies.parallelism_table_top_housing": {
+      "status": "accepted",
+      "value": "0.06",
+      "value_type": "number",
+      "unit": "mm",
+      "evidence": {
+        "page": 1,
+        "section": "Accuracies",
+        "label": "parallelism table top / housing",
+        "rows": [
+          "Planparallelität Schaltteller zu Gehäuse                   0,06 mm                    parallelism table top / housing"
+        ]
+      }
+    },
+    "accuracies.indexing_accuracy": {
+      "status": "accepted",
+      "value": "20",
+      "value_type": "number",
+      "unit": "arcsec",
+      "modifier": "plus_minus",
+      "evidence": {
+        "page": 1,
+        "section": "Accuracies",
+        "label": "indexing accuracy in arc sec",
+        "rows": [
+          "Teilgenauigkeit in Winkelsekunden                    ±       20 \"                     indexing accuracy in arc sec"
+        ]
+      }
+    },
+    "indexing.indexing_time_ts": {
+      "status": "accepted",
+      "value": "4.08",
+      "value_type": "number",
+      "unit": "s",
+      "evidence": {
+        "page": 1,
+        "section": "Indexing time",
+        "label": "indexing time ts",
+        "rows": [
+          "Schaltzeit ts                                              4,08 s                     indexing time ts                          1"
+        ]
+      }
+    },
+    "indexing.dwell_time_th": {
+      "status": "accepted",
+      "value": "0.32",
+      "value_type": "number",
+      "unit": "s",
+      "evidence": {
+        "page": 1,
+        "section": "Indexing time",
+        "label": "dwell time th",
+        "rows": [
+          "Haltezeit th                                               0,32 s                     dwell time th                             1"
+        ]
+      }
+    },
+    "allowed_loading.rotating_diameter": {
+      "status": "accepted",
+      "value": "2000",
+      "value_type": "number",
+      "unit": "mm",
+      "modifier": "diameter",
+      "evidence": {
+        "page": 1,
+        "section": "Allowed loading data",
+        "label": "rotating diameter",
+        "rows": [
+          "drehender Durchmesser                               Ø 2000 mm                         rotating diameter"
+        ]
+      }
+    },
+    "allowed_loading.mass_moment_of_inertia": {
+      "status": "accepted",
+      "value": "260",
+      "value_type": "number",
+      "unit": "kgm²",
+      "evidence": {
+        "page": 1,
+        "section": "Allowed loading data",
+        "label": "mass moment of inertia",
+        "rows": [
+          "Massenträgheitsmoment                                  260 kgm²                       mass moment of inertia"
+        ]
+      }
+    },
+    "allowed_loading.additional_tangential_moment": {
+      "status": "accepted",
+      "value": "0",
+      "value_type": "number",
+      "unit": "Nm",
+      "evidence": {
+        "page": 1,
+        "section": "Allowed loading data",
+        "label": "additional tangential moment",
+        "rows": [
+          "zusätzliches Lastmoment                                        0 Nm                   additional tangential moment"
+        ]
+      }
+    },
+    "drive.drive_arrangement": {
+      "status": "accepted",
+      "value": "142",
+      "value_type": "number",
+      "evidence": {
+        "page": 2,
+        "section": "Drive Data",
+        "label": "drive arrangement",
+        "rows": [
+          "Antriebsanordnung                                          142                        drive arrangement"
+        ]
+      }
+    },
+    "drive.motor_brand": {
+      "status": "accepted",
+      "value": "SEW",
+      "value_type": "text",
+      "evidence": {
+        "page": 2,
+        "section": "Drive Data",
+        "label": "motor brand",
+        "rows": [
+          "Motor Fabrikat                                              SEW                       motor brand"
+        ]
+      }
+    },
+    "drive.type_drive_data": {
+      "status": "accepted",
+      "value": "SA57DRN80MK6BE1 /HR/IS/TF",
+      "value_type": "text",
+      "evidence": {
+        "page": 2,
+        "section": "Drive Data",
+        "label": "type",
+        "rows": [
+          "                                                 SA57DRN80MK6BE1                                                 1",
+          "Typ                                                                                   type",
+          "                                                     /HR/IS/TF"
+        ]
+      }
+    },
+    "drive.motor_speed": {
+      "status": "accepted",
+      "value": "935",
+      "value_type": "number",
+      "unit": "min-1",
+      "evidence": {
+        "page": 2,
+        "section": "Drive Data",
+        "label": "motor speed n1",
+        "rows": [
+          "Drehzahl n1                                                935 min-1                  motor speed n1             1"
+        ]
+      }
+    },
+    "drive.design": {
+      "status": "accepted",
+      "value": "M3B-0°",
+      "value_type": "text",
+      "evidence": {
+        "page": 2,
+        "section": "Drive Data",
+        "label": "design",
+        "rows": [
+          "Bauform                                                    M3B-0°                     design"
+        ]
+      }
+    },
+    "drive.voltage_frequency": {
+      "status": "accepted",
+      "value": "230/400V 50Hz",
+      "value_type": "text",
+      "evidence": {
+        "page": 2,
+        "section": "Drive Data",
+        "label": "voltage, frequency",
+        "rows": [
+          "Spannung, Frequenz                                   230/400V 50Hz                    voltage, frequency"
+        ]
+      }
+    },
+    "drive.power": {
+      "status": "accepted",
+      "value": "0.37",
+      "value_type": "number",
+      "unit": "kW",
+      "evidence": {
+        "page": 2,
+        "section": "Drive Data",
+        "label": "power",
+        "rows": [
+          "Leistung                                                   0,37 kW                    power"
+        ]
+      }
+    },
+    "drive.current": {
+      "status": "accepted",
+      "value": "1.13",
+      "value_type": "number",
+      "unit": "A",
+      "evidence": {
+        "page": 2,
+        "section": "Drive Data",
+        "label": "current",
+        "rows": [
+          "Strom         rY                                           1,13 A                     current         rY"
+        ]
+      }
+    },
+    "drive.protection_class": {
+      "status": "accepted",
+      "value": "F / IP54",
+      "value_type": "text",
+      "evidence": {
+        "page": 2,
+        "section": "Drive Data",
+        "label": "protection class",
+        "rows": [
+          "Wärmeklasse, Schutzart                                         F / IP54               protection class"
+        ]
+      }
+    },
+    "drive.brake_voltage_moment": {
+      "status": "accepted",
+      "value": "400VAC 5 Nm",
+      "value_type": "text",
+      "evidence": {
+        "page": 2,
+        "section": "Drive Data",
+        "label": "brake voltage, moment",
+        "rows": [
+          "Bremse Spannung, Moment                        400VAC             5 Nm                brake voltage, moment"
+        ]
+      }
+    },
+    "gearbox.type_gearbox": {
+      "status": "accepted",
+      "value": "Schneckengetriebe worm gear unit",
+      "value_type": "text",
+      "evidence": {
+        "page": 2,
+        "section": "Gearbox",
+        "label": "type",
+        "rows": [
+          "Typ                                               Schneckengetriebe                   type",
+          "                                                     worm gear unit"
+        ]
+      }
+    },
+    "gearbox.gear_reduction": {
+      "status": "accepted",
+      "value": "69.39",
+      "value_type": "number",
+      "evidence": {
+        "page": 2,
+        "section": "Gearbox",
+        "label": "gear reduction",
+        "rows": [
+          "Getriebeübersetzung                                           i= 69,39                gear reduction"
+        ]
+      }
+    },
+    "gearbox.speed_n2": {
+      "status": "accepted",
+      "value": "13",
+      "value_type": "number",
+      "evidence": {
+        "page": 2,
+        "section": "Gearbox",
+        "label": "motor speed n2",
+        "rows": [
+          "Drehzahl n2                                                   13                      motor speed n2"
+        ]
+      }
+    },
+    "sensors.position_switch": {
+      "status": "accepted",
+      "value": "BES M12MI-PSC20B- S04G Balluff",
+      "value_type": "text",
+      "evidence": {
+        "page": 2,
+        "section": "Sensors",
+        "label": "switch \"motor off\" and",
+        "rows": [
+          "Schalter \"Motor aus\" und                         BES M12MI-PSC20B-                    switch \"motor off\" and",
+          "\"Schaltteller in Position\"                          S04G Balluff                      \"table top in position\""
+        ]
+      }
+    },
+    "sensors.plug": {
+      "status": "accepted",
+      "value": "ohne / without",
+      "value_type": "text",
+      "evidence": {
+        "page": 2,
+        "section": "Sensors",
+        "label": "plug",
+        "rows": [
+          "Stecker                                              ohne / without                   plug"
+        ]
+      }
+    },
+    "additional_assemblies.centring_ring": {
+      "status": "accepted",
+      "value": "Ø 170 k6",
+      "value_type": "text",
+      "evidence": {
+        "page": 2,
+        "section": "Additional assemblies",
+        "label": "centering ring",
+        "rows": [
+          "Zentrierring                                        Ø      170 k6                     centering ring"
+        ]
+      }
+    }
+  }
+}
